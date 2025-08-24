@@ -1,0 +1,166 @@
+/* css clolors */
+.red {
+    color: red;
+}
+
+/* rgb
+    rgb(red, green, blue)
+*/
+.rgb {
+    color: rgb(35, 103, 140);
+}
+
+/* rgba
+    rgba(red, green, blue, alpha-channel/opacity)
+*/
+.rgba {
+    color: rgba(35, 103, 140, .5);
+}
+
+.hexcolor {
+    color: #27ae60;
+}
+
+/* font-family */
+.serif {
+    font-family: serif;
+}
+
+.sans-serif {
+    font-family: sans-serif;
+}
+
+.monospace {
+    font-family: monospace;
+}
+
+/* font-size
+    16px = 1em = 100%
+*/
+.px {
+    font-size: 16px;
+}
+
+.em {
+    font-size: 1em;
+}
+
+.percent {
+    font-size: 100%;
+}
+
+/* font-weight */
+.font-weight-bold {
+    font-weight: bold;
+}
+
+.font-weight-bolder {
+    font-weight: bolder;
+}
+
+.font-weight-lighter {
+    font-weight: lighter;
+}
+
+.font-weight-100 {
+    font-weight: 100;
+}
+
+.font-weight-500 {
+    font-weight: 500;
+}
+
+.font-weight-900 {
+    font-weight: 900;
+}
+
+/* font-style */
+.fonts-tyle-normal {
+    font-style: normal;
+}
+
+.fonts-tyle-italic {
+    font-style: italic;
+}
+
+.fonts-tyle-oblique {
+    font-style: oblique;
+}
+
+/* text-transform */
+.uppercase {
+    text-transform: uppercase;
+}
+
+.lowercase {
+    text-transform: lowercase;
+}
+
+.capitalize {
+    text-transform: capitalize;
+}
+
+/* text-decoration */
+.text-overline {
+    text-decoration: overline;
+}
+
+.line-through {
+    text-decoration: line-through;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+/* text-align */
+.left {
+    text-align: left;
+}
+
+.center {
+    text-align: center;
+}
+
+.right {
+    text-align: right;
+}
+
+/* text-shadow
+    1st value = horizontal(- go left), (+ go right)
+    2nd value = vertical(- go top), (+ go bottom)
+    3rd value = blurry
+    4th value = color
+*/
+.text-shadow {
+    text-shadow: 2px 2px 3px #961204;
+}
+
+/* text-indent */
+.text-indent-px {
+    width: 200px;
+    text-indent: 50px;
+}
+
+.text-indent-percent {
+    width: 200px;
+    text-indent: 5%;
+}
+
+.text-indent-em {
+    width: 200px;
+    text-indent: 5em;
+}
+
+/* letter-spacing */
+.letter-spacing {
+    letter-spacing: 30px;
+}
+
+/* word-spacing */
+.word-spacing {
+    word-spacing: 50px;
+}
+
+
+

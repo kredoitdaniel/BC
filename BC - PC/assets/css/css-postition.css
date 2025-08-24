@@ -1,0 +1,109 @@
+.static {
+    background-color: red;
+    height: 50px;
+    color: wheat;
+    /* top and left 50px won't be applied because 
+        the position is static by default. */
+    left: 50px;
+    top: 50px;
+}
+
+.relative {
+    background-color: red;
+    height: 50px;
+    color: wheat;
+    position: relative;
+    left: 50px;
+}
+
+.absolute {
+    background-color: aqua;
+    color: black;
+    height: 50px;
+    width: 100px;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.abs-parent {
+    border: 1px solid green;
+    height: 150px;
+    width: 300px;
+    position: relative;
+}
+
+.abs-child {
+    background-color: aqua;
+    height: 50px;
+    width: 100px;
+    margin: 0;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+/* CSS Display */
+/* CSS Display */
+.block {
+    /* 
+        display block accepts margin and padding
+        for all sides
+    */
+    background-color: skyblue;
+    width: 100px; 
+    margin: 40px;
+    padding: 40px;
+}
+
+.inline {
+    text-decoration: none;
+    background-color: grey;
+    /* display inline accepts padding all sides
+        and margin but only right and left,
+        it won't accept margin top and margin bottom 
+    */
+    padding: 30px;
+    margin-left: 40px;
+}
+
+.inline-block {
+    /* 
+        display inline-block accepts margin and padding
+        for all sides
+    */
+    text-decoration: none;
+    background-color: hotpink;
+    display: inline-block;
+    padding: 30px; 
+    margin: 40px;
+}
+
+/* Z-Index */
+.one {
+    background-color: aqua;
+    height: 50px;
+    width: 50px;
+    position: relative;
+    z-index: 3;
+}
+
+.two {
+    background-color: hotpink;
+    height: 50px;
+    width: 50px;
+    position: relative;
+    left: 20px;
+    bottom: 40px;
+    z-index: 2;
+}
+
+.three {
+    background-color: yellowgreen;
+    height: 50px;
+    width: 50px;
+    position: relative;
+    left: 40px;
+    bottom: 70px;
+    z-index: 1;
+}

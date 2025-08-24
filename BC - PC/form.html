@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form</title>
+</head>
+<body>
+    <form action="" method="get">
+        <table>
+            <tr>
+                <!-- Text Input -->
+                <td><label for="first-name">First Name:</label></td>
+                <td><input type="text" name="first-name" id="first-name"></td>
+                <td><label for="last-name">Last Name:</label></td>
+                <td><input type="text" name="last-name" id="last-name"></td>
+            </tr>
+            <tr>
+                <!-- Password Input -->
+                <td><label for="password">Password:</label></td>
+                <td><input type="password" name="password" id="password"></td>
+                <!-- Number Input -->
+                <td><label for="age">Age:</label></td>
+                <td><input type="number" name="age" id="age"></td>
+            </tr>
+            <tr>
+                <!-- Date Input -->
+                <td><label for="bday">Birthday:</label></td>
+                <td><input type="date" name="bday" id="bday"></td>
+                <!-- Email Input -->
+                <td><label for="email">Email:</label></td>
+                <td><input type="email" name="email" id="email"></td>
+            </tr>
+        </table>
+
+        <!-- Text Area -->
+        <label for="comments">Comments:</label>
+        <textarea name="feedback" id="" cols="30" rows="10"></textarea>
+
+        <!-- Radio Button -->
+        <p>Please select your favorite music genre:</p>
+        <input type="radio" name="music" id="rock" value="rock">
+        <label for="rock">Rock</label>
+
+        <input type="radio" name="music" id="pop" value="pop">
+        <label for="pop">Pop</label>
+
+        <input type="radio" name="music" id="jazz" value="jazz">
+        <label for="jazz">Jazz</label>
+        <br>
+
+        <p>Please select your favorite food:</p>
+        <!-- Checkbox -->
+        <input type="checkbox" name="food" id="ramen" value="ramen">
+        <label for="ramen">Ramen</label>
+
+        <input type="checkbox" name="food" id="sushi" value="sushi">
+        <label for="sushi">Sushi</label>
+
+        <input type="checkbox" name="food" id="curry" value="curry">
+        <label for="curry">Curry</label>
+        <br>
+
+        <!-- Dropdown List -->
+        <label for="device">What is your device?</label>
+        <select name="device" id="device">
+            <option value="macbook">Macbook</option>
+            <option value="ipad">iPad</option>
+            <option value="iphone">iPhone</option>
+        </select>
+        <br>
+    </form>  
+          
+    
+</body>
+</html>

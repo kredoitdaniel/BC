@@ -1,0 +1,44 @@
+/* 
+    display: inline;
+        - accepts padding for all sides
+        - accepts margin but right and left only
+
+    display: block;
+        - accepts padding for all sides
+        - accepts margin for all sides
+
+    display: inline-block;
+        - will have the characteristic of a block element 
+            but sits on a line.
+
+    display: none;
+        - will hide the element
+*/
+
+.display-inline {
+    background-color: lightgrey;
+    padding: 2em;
+    margin-left: 30px;
+    margin-right: 40px;
+    /* margin-top: 50px; */
+}
+
+.display-block {
+    background-color: thistle;
+    padding: 2em;
+    display: block;
+    margin-left: 40px;
+    margin-top: 50px;
+}
+
+.display-inline-block {
+    background-color: aqua;
+    padding: 2em;
+    display: inline-block;
+    margin-top: 30px;
+}
+
+.display-none {
+    display: none;
+}
+

@@ -1,0 +1,128 @@
+.box-1 {
+    border: 1px solid black;
+    margin: 20px 40px 60px 80px;
+}
+
+.box-2 {
+    border: 1px solid red;
+    /* padding: 40px 30px 20px 10px;
+    background-color: aqua; */
+}
+
+.border {
+    border: 2px solid teal;
+    /* border-radius: 50%;
+    height: 100px;
+    text-align: center; */
+}
+
+/* overflow */
+.overflow {
+    height: 200px;
+    width: 250px;
+    background-color: aquamarine;
+    margin-top: 20px;
+    overflow: scroll;
+    
+    /* overflow: hidden;
+        overflow: scroll;
+    */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* * {
+    margin: 0;
+}
+
+.box-1 {
+    background-color: gray;
+    height: 250px;
+    width: 250px;
+    margin: 60px 40px 20px 10px;
+
+}
+
+.box-2 {
+    background-color: aquamarine;
+    height: 250px;
+    width: 250px;
+    padding: 60px 40px 20px 10px;
+
+    border: 3px solid #9814ce;
+}
+
+.box-3 {
+    background-color: bisque;
+    height: 50px;
+    width: 50px;
+    margin-top: 20px;
+    margin-left: 20px;
+
+    border-top: 3px groove tomato;
+    border-bottom: 3px dashed dodgerblue;
+}
+
+.box-4 {
+    margin: 40px;
+    border: 3px solid black;
+    border-radius: 50px;
+}
+
+.box-5 {
+    background-color: aqua;
+    height: 200px;
+    width: 200px;
+    overflow: scroll;
+} 
+
+.box-shadow {
+    border: 1px solid black;
+    margin: 20px;
+    width: 200px;
+  
+    box-shadow: 10px 15px 10px 5px red;
+}
+
+.box-sizing {
+    background-color: aquamarine;
+    height: 200px;
+    width: 200px;
+
+    padding-top: 20px;
+    padding-bottom: 20px;
+    box-sizing: border-box;
+    margin-top: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 300px;
+    text-align: center;
+} */

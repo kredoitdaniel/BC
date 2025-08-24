@@ -1,0 +1,27 @@
+/* External CSS */
+
+/* CSS SELECTORS */
+/* universal selector */
+* {
+    color: blue;
+}
+
+/* Element Selector */
+h1 {
+    color: red;
+}
+
+
+/* Class Selector */
+.name {
+    color: green;
+}
+
+.lorem {
+    color: brown;
+}
+
+/* ID Selector */
+#introduction {
+    color: purple;
+}

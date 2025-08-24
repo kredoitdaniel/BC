@@ -1,0 +1,49 @@
+/* CSS Selectors */
+
+/* universal selector 
+    * THIS IS CALLED A UNIVERSAL SELECTOR.
+    YOU CAN USE THIS TO ADD STYLES TO ALL ELEMENTS.
+*/
+* {
+    color: blue;
+}
+
+/* element selector */
+h1 {
+    color: red;
+}
+
+a {
+    color: black;
+}
+
+span {
+    color: hotpink;
+}
+
+/* class selector */
+.header {
+    background-color: aquamarine;
+}
+
+/* id selector */
+#description {
+    background-color: burlywood;
+}
+
+/* and selector using (,) */
+.content-1,
+.content-2,
+.content-3 {
+    background-color: darkkhaki;
+}
+
+/* descendant selector using space
+    to target specific selector
+*/
+.content-3 .first-p{
+    color: green;
+}
+
+
+

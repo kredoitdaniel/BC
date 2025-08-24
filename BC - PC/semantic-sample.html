@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semantic Layout Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+
+    header, nav, section, article, aside, footer {
+      border: 1px solid #ddd;
+      margin: 10px;
+      padding: 10px;
+      border-radius: 5px;
+      background-color: #fff;
+    }
+
+    header {
+      background-color: #f0f0f0;
+    }
+
+    nav ul {
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+    }
+
+    main {
+      display: flex;
+      gap: 10px;
+    }
+
+    section {
+      flex: 3;
+    }
+
+    aside {
+      flex: 1;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #f0f0f0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Website</h1>
+    <p>Welcome to my website. Enjoy your stay!</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Section Title</h2>
+      <p>This is a section. It might contain multiple articles or other subsections.</p>
+      <article>
+        <h3>Article Title</h3>
+        <p>This is an article within the section. It contains the main content on a topic.</p>
+      </article>
+    </section>
+
+    <aside>
+      <h3>Sidebar</h3>
+      <p>This is additional information like links, ads, or widgets.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Website. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+.container1 {
+    width: 300px;
+    height: 300px;
+    background-color: aqua;
+    background-image: url(../images/jaguar1.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.container2 {
+    height: 300px;
+    background-color: aqua;
+    background-image: url(../images/jaguar1.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}

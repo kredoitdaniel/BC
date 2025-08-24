@@ -1,0 +1,35 @@
+table,
+th,
+td {
+    /* border: width style color */
+    border: 1px solid black;
+
+    /* 
+        empty-cells: show; 
+        empty-cells: hide; 
+    */
+    empty-cells: show;
+
+
+    /* 
+        border-collapse: separate;
+        border-collapse: collapse;
+    */
+    border-collapse: separate;
+
+
+    /* 
+        border-spacing: horizontal vertical
+    */
+    border-spacing: 30px 10px;
+}
+
+thead {
+    background-color: deeppink;
+}
+
+
+
+table {
+    width: 300px;
+}

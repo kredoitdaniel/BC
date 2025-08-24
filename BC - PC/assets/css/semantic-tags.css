@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+}
+
+header, nav, section, article, aside, footer{
+    border: 1px solid #ddd;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+header {
+    background-color: #f0f0f0;
+}
+
+nav {
+    overflow: auto;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    gap: 15px;
+}
+
+
+
+nav ul li {
+    float: left;
+    margin-right: 1%;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+}
+
+main {
+    overflow: auto;
+}
+
+section, aside {
+    float: left;
+}
+
+main section{
+    width: 70%;
+}
+
+main aside {
+    margin-right: 0;
+    width: 25%;
+}
+
+footer {
+    text-align: center;
+    background-color: #f0f0f0;
+  }

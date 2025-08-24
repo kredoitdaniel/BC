@@ -1,0 +1,27 @@
+.box-1 {
+    width: 200px;
+    height: 200px;
+    background-color: green;
+    position: relative;
+    z-index: 3;
+}
+
+.box-2 {
+    width: 200px;
+    height: 200px;
+    background-color: lightskyblue;
+    position: relative;
+    left: 150px;
+    bottom: 100px;
+    z-index: 2;
+}
+
+.box-3 {
+    width: 200px;
+    height: 200px;
+    background-color: palevioletred;
+    position: relative;
+    left: 250px;
+    bottom: 200px;
+    z-index: 1;
+}

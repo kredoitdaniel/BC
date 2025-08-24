@@ -1,0 +1,83 @@
+.float-left {
+    float: left;
+}
+
+.float-right {
+    float: right;
+}
+
+.float-none {
+    clear: both;
+}
+
+
+.cards {
+    border: 3px solid red;
+    width: 50%;
+    overflow: auto;
+}
+
+.card-blue {
+    background-color: blue;
+    height: 300px;
+    width: 48%;
+    float: left;
+    margin-right: 4%;
+}
+
+.card-green {
+    background-color: green;
+    height: 300px;
+    width: 48%;
+    float: left;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .chapter-1 {
+    float: left;
+}
+
+.chapter-2 {
+    float: right;
+}
+
+.chapter-3 {
+    clear: both;
+}
+
+.box {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 2px solid tomato;
+    width: 50%;
+    overflow: auto;
+}
+
+.box-a {
+    background-color: aquamarine;
+    height: 100px;
+    width: 48%;
+    float: left;
+    margin-right: 4%;
+}
+
+.box-b {
+    background-color: burlywood;
+    height: 100px;
+    width: 48%;
+    float: left;
+} */
